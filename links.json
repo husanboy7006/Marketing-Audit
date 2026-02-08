@@ -1,0 +1,63 @@
+{
+  "name": "Dasturchi Husan",
+  "bio": "Assalomu alaykum! Men dasturlash olamiga yangi kirib keldim. Bu sahifada o'rganayotgan narsalarim va kichik ishlarimni joylab boraman.",
+  "profile_image": "static/profile_logo.png",
+  "links": [
+    {
+      "title": "Instagram",
+      "url": "#",
+      "icon": "fab fa-instagram",
+      "description": "Mening kundalik hayotim va ish jarayonlarim.",
+      "color": "pink",
+      "active": true,
+      "sublinks": [
+        {
+          "title": "Dasturchi Husan",
+          "url": "https://instagram.com/dasturchi_husan",
+          "icon": "fab fa-instagram"
+        },
+        {
+          "title": "Dasturchi AI",
+          "url": "https://instagram.com/dasturchi__ai",
+          "icon": "fas fa-robot"
+        }
+      ]
+    },
+    {
+      "title": "GitHub Portfolio",
+      "url": "https://github.com/husanboy7006",
+      "icon": "fab fa-github",
+      "description": "Ochiq kodli loyihalarim va kodlarim.",
+      "color": "gray",
+      "active": true
+    },
+    {
+      "title": "Soff.uz",
+      "url": "#",
+      "icon": "fas fa-shopping-bag",
+      "description": "Raqamli mahsulotlar va xizmatlar platformasi.",
+      "color": "red",
+      "active": true,
+      "sublinks": [
+        {
+          "title": "Soff.uz",
+          "url": "https://soff.uz",
+          "icon": "fas fa-home"
+        },
+        {
+          "title": "Mahsulotlar",
+          "url": "https://seller.soff.uz/seller/products",
+          "icon": "fas fa-box-open"
+        }
+      ]
+    },
+    {
+      "title": "Telegram Kanalim",
+      "url": "#",
+      "icon": "fab fa-telegram",
+      "description": "Eng so'nggi yangiliklar va foydali postlar.",
+      "color": "blue",
+      "active": false
+    }
+  ]
+}
